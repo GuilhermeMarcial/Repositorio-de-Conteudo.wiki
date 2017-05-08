@@ -1,8 +1,8 @@
 # Plataforma de Conteúdo
 
 ## Requisitos
-* Runtime [.Net Core](https://www.microsoft.com/net/download/core#/runtime) v1.1
-* Banco de Dados [MySQL](https://dev.mysql.com/downloads/)
+* Runtime .Net Core v1.1
+* Banco de Dados MySQL
 
 ## Artefatos da aplicação
 * Release do projeto
