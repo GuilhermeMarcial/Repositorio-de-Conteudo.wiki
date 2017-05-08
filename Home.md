@@ -10,4 +10,8 @@
 * Estrutura de Pastas de Upload
 
 ## Montando o ambiente:
-* Instalar runtime [.Net Core](https://www.microsoft.com/net/download/core#/runtime) v1.1
+* Instalar: Runtime [.Net Core](https://www.microsoft.com/net/download/core#/runtime) v1.1
+* Instalar: Banco de Dados [MySQL](https://dev.mysql.com/downloads/)
+* Obter o release do projeto
+* Importar as dumps para o banco
+* Organizar a estrutura da pasta de uploads
