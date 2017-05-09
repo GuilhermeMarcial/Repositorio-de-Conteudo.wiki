@@ -31,12 +31,17 @@ Canal para disponibilização de conteúdos, surgindo um padrão, desvinculando 
 
 ## Rodando a aplicação na sua maquina
 ### Linux
-1. Entre no diretório dentro da estrutura da aplicação:
+1. Entre no diretório onde esta a DLL da aplicação:
    #### "Plataforma de Conteúdo v1.0.0/Presenter"
-2. Execute a aplicação com o comando dotnet e a dll da aplicação:
+2. Para subir a aplicação, execute o comando dotnet e a dll da aplicação:
    #### "dotnet PlataformaDeEnsino.Presenter.dll"
 3. Dentro do terminal onde executou a aplicação, verifique a porta onde a aplicação esta rodando, provavelmente sera a "http://localhost:5000".
 4. Acesse e a aplicação estará rodando.
 
 ### Windows
-Em breve
+1. Abra o prompt de comando no diretório onde esta a DLL da aplicação:
+   #### "Plataforma de Conteúdo v1.0.0/Presenter"
+2. Para subir a aplicação, execute o comando dotnet e a dll da aplicação:
+   #### "dotnet PlataformaDeEnsino.Presenter.dll"
+3. Dentro do terminal onde executou a aplicação, verifique a porta onde a aplicação esta rodando, provavelmente sera a "http://localhost:5000".
+4. Acesse e a aplicação estará rodando.
