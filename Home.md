@@ -15,10 +15,10 @@ Canal para disponibilização de conteúdos, surgindo um padrão, desvinculando 
 
 
 ## Montando o ambiente:
-* Instalar: Runtime [.Net Core](https://www.microsoft.com/net/download/core#/runtime) v1.1
-* Instalar: Banco de Dados [MySQL](https://dev.mysql.com/downloads/)
-* Obter o [release do projeto](https://github.com/GuilhermeMarcial/Plataforma-de-Ensino-Conteudo-e-Avaliacao/releases)
-* Configurando o banco:
+1. Instalar: Runtime [.Net Core](https://www.microsoft.com/net/download/core#/runtime) v1.1
+2. Instalar: Banco de Dados [MySQL](https://dev.mysql.com/downloads/)
+3. Obter o [release do projeto](https://github.com/GuilhermeMarcial/Plataforma-de-Ensino-Conteudo-e-Avaliacao/releases)
+4. Configurando o banco:
   * Criar um usuário no banco com os seguintes dados
     * Usuário: plataformadeconteudo
     * Senha: @3040#$
@@ -26,6 +26,8 @@ Canal para disponibilização de conteúdos, surgindo um padrão, desvinculando 
     * Nome: ConteudoDatabase
   * Importar as dumps para o banco
     * Pasta banco
+5. Extrair a aplicação para o diretório desejado
+    * Observação importante, manter a pasta "Uploads" no mesmo nível que a da aplicação, uma do lado da outra. 
 
 ## Rodando a aplicação na sua maquina
-Em breve
+1. Em breve
